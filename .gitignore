@@ -1,0 +1,35 @@
+# ========== IGNORE THESE ==========
+# Data directories
+gharchive_*/
+spark_events_backup*/
+
+# Image files (all PNGs, anywhere)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+
+# Data files
+*.json.gz
+*.json
+*.csv
+*.parquet
+
+# Environment
+spark_env/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# ========== BUT KEEP THESE ==========
+# Override: Keep all Python files in Extras
+!Extras/*.py
+!Extras/*.sh
