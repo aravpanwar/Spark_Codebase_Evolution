@@ -1,5 +1,10 @@
 # Spark Codebase Evolution
 
+Pull data using download_and_filter.sh from GHArchive
+
+Filter Data using filter_spark_events_v3.py
+
+
 Big Data Analytics, 7th semester 10 mark mini-project.
 6 month Analysis of Apache Spark GitHub activity using GHArchive data.
 
