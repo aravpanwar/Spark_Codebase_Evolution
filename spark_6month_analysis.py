@@ -332,7 +332,10 @@ print(TerminalFormatter.header("FINAL DATA PROCESSING"))
 
 try:
     # Convert timestamp and add temporal columns
+    # Convert timestamp and add temporal columns
+    # FIX APPLIED: Added .filter() to strictly enforce the end date and remove July artifacts
     df_final = df_combined.withColumn("created_at", to_timestamp("created_at")) \
+                         .filter(col("created_at") < "2024-07-01") \
                          .withColumn("month", month("created_at")) \
                          .withColumn("year", year("created_at")) \
                          .withColumn("day_of_week", dayofweek("created_at")) \
