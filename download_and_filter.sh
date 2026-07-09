@@ -8,7 +8,7 @@ for MONTH in $(seq -w $START_MONTH $END_MONTH); do
     RAW_DIR="/home/arav/projects/data_analytics/gharchive_${YEAR}_${MONTH}"
     mkdir -p "$RAW_DIR"
 
-    echo "📥 Downloading GHArchive data for $YEAR-$MONTH..."
+    echo "Downloading GHArchive data for $YEAR-$MONTH..."
 
     # Loop over days and hours
     for DAY in $(seq -w 1 31); do
