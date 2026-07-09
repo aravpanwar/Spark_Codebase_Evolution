@@ -33,3 +33,6 @@ Thumbs.db
 # Override: Keep all Python files in Extras
 !Extras/*.py
 !Extras/*.sh
+
+# Override: keep the final figures
+!figures/*.png
