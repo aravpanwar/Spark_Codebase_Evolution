@@ -36,3 +36,8 @@ Thumbs.db
 
 # Override: keep the final figures
 !figures/*.png
+
+# gharc redo outputs (data is regenerated, results are committed)
+redo/data/
+!redo/results/*.json
+!redo/results/*.png
