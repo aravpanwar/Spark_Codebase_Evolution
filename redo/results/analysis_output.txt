@@ -1,0 +1,90 @@
+Loaded 6,143 events from gharchive_2024_01.parquet
+Loaded 5,498 events from gharchive_2024_02.parquet
+Loaded 7,577 events from gharchive_2024_03.parquet
+Loaded 8,831 events from gharchive_2024_04.parquet
+Loaded 7,297 events from gharchive_2024_05.parquet
+Loaded 5,122 events from gharchive_2024_06.parquet
+
+Events in window after filters: 40,468
+
+Monthly contributor metrics
+ month  unique_contributors  total_events  activity_types
+     1                  509          6143               9
+     2                  472          5498              10
+     3                  515          7577               9
+     4                  529          8831               8
+     5                  480          7297               9
+     6                  466          5122              10
+
+Event type distribution
+                         type  event_count  unique_actors
+       PullRequestReviewEvent        13199            265
+PullRequestReviewCommentEvent         9934            242
+            IssueCommentEvent         7831            330
+             PullRequestEvent         4992            284
+                    PushEvent         2276             24
+                   WatchEvent         1569           1534
+                    ForkEvent          632            599
+                  CreateEvent           21              7
+                  DeleteEvent           11              4
+           CommitCommentEvent            3              2
+
+Event categories
+   category  count  percentage
+code_review  23133        57.2
+development   7300        18.0
+ discussion   7834        19.4
+  community   2201         5.4
+
+Contributor tiers
+      tier  contributors  total_events
+    Casual          2226          2907
+Occasional           130          4271
+    Active            37         11905
+      Core             9         21385
+
+Top 10 contributors
+  contributor  total_events  activity_diversity  active_months   tier
+dongjoon-hyun          5256                   6              6   Core
+  HyukjinKwon          4016                   6              6   Core
+    cloud-fan          3748                   5              6   Core
+     yaooqinn          1845                   5              6   Core
+   panbingkun          1752                   4              6   Core
+gengliangwang          1320                   5              6   Core
+  LuciferYang          1270                   5              6   Core
+      uros-db          1109                   5              5   Core
+ zhengruifeng          1069                   5              6   Core
+      MaxGekk           997                   5              3 Active
+
+Comparison with the original run
+  (original event-type, tier, and contributor totals include the
+  26 pre-fix July events, so small deltas are expected there)
+  metric                                 original     redo delta
+  total events (fixed window)              40,211   40,468 +257
+  events in 2024-01                         6,085    6,143 +58
+  events in 2024-02                         5,526    5,498 -28
+  events in 2024-03                         7,590    7,577 -13
+  events in 2024-04                         8,696    8,831 +135
+  events in 2024-05                         7,418    7,297 -121
+  events in 2024-06                         4,896    5,122 +226
+  contributors in 2024-01                     508      509 +1
+  contributors in 2024-02                     471      472 +1
+  contributors in 2024-03                     515      515 +0
+  contributors in 2024-04                     526      529 +3
+  contributors in 2024-05                     481      480 -1
+  contributors in 2024-06                     442      466 +24
+  unique contributors                       2,384    2,402 +18
+  PullRequestReviewEvent                   13,142   13,199 +57
+  PullRequestReviewCommentEvent             9,902    9,934 +32
+  IssueCommentEvent                         7,775    7,831 +56
+  PullRequestEvent                          4,948    4,992 +44
+  PushEvent                                 2,258    2,276 +18
+  WatchEvent                                1,556    1,569 +13
+  ForkEvent                                   624      632 +8
+  CreateEvent                                  19       21 +2
+  DeleteEvent                                  10       11 +1
+  CommitCommentEvent                            3        3 +0
+  dongjoon-hyun events                      5,256    5,256 +0
+
+Summary written to C:\Users\Arva Panwar\Documents\Arav's Projects\spark\redo\results\analysis_summary.json
+Figure written to C:\Users\Arva Panwar\Documents\Arav's Projects\spark\redo\results\comprehensive_analysis_redo.png

@@ -1,0 +1,193 @@
+{
+  "window": [
+    "2024-01-01",
+    "2024-07-01"
+  ],
+  "total_events": 40468,
+  "unique_contributors": 2402,
+  "review_percentage": 57.2,
+  "monthly": [
+    {
+      "month": 1,
+      "unique_contributors": 509,
+      "total_events": 6143,
+      "activity_types": 9
+    },
+    {
+      "month": 2,
+      "unique_contributors": 472,
+      "total_events": 5498,
+      "activity_types": 10
+    },
+    {
+      "month": 3,
+      "unique_contributors": 515,
+      "total_events": 7577,
+      "activity_types": 9
+    },
+    {
+      "month": 4,
+      "unique_contributors": 529,
+      "total_events": 8831,
+      "activity_types": 8
+    },
+    {
+      "month": 5,
+      "unique_contributors": 480,
+      "total_events": 7297,
+      "activity_types": 9
+    },
+    {
+      "month": 6,
+      "unique_contributors": 466,
+      "total_events": 5122,
+      "activity_types": 10
+    }
+  ],
+  "event_types": [
+    {
+      "type": "PullRequestReviewEvent",
+      "event_count": 13199,
+      "unique_actors": 265
+    },
+    {
+      "type": "PullRequestReviewCommentEvent",
+      "event_count": 9934,
+      "unique_actors": 242
+    },
+    {
+      "type": "IssueCommentEvent",
+      "event_count": 7831,
+      "unique_actors": 330
+    },
+    {
+      "type": "PullRequestEvent",
+      "event_count": 4992,
+      "unique_actors": 284
+    },
+    {
+      "type": "PushEvent",
+      "event_count": 2276,
+      "unique_actors": 24
+    },
+    {
+      "type": "WatchEvent",
+      "event_count": 1569,
+      "unique_actors": 1534
+    },
+    {
+      "type": "ForkEvent",
+      "event_count": 632,
+      "unique_actors": 599
+    },
+    {
+      "type": "CreateEvent",
+      "event_count": 21,
+      "unique_actors": 7
+    },
+    {
+      "type": "DeleteEvent",
+      "event_count": 11,
+      "unique_actors": 4
+    },
+    {
+      "type": "CommitCommentEvent",
+      "event_count": 3,
+      "unique_actors": 2
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "Casual",
+      "contributors": 2226,
+      "total_events": 2907
+    },
+    {
+      "tier": "Occasional",
+      "contributors": 130,
+      "total_events": 4271
+    },
+    {
+      "tier": "Active",
+      "contributors": 37,
+      "total_events": 11905
+    },
+    {
+      "tier": "Core",
+      "contributors": 9,
+      "total_events": 21385
+    }
+  ],
+  "top10": [
+    {
+      "contributor": "dongjoon-hyun",
+      "total_events": 5256,
+      "activity_diversity": 6,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "HyukjinKwon",
+      "total_events": 4016,
+      "activity_diversity": 6,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "cloud-fan",
+      "total_events": 3748,
+      "activity_diversity": 5,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "yaooqinn",
+      "total_events": 1845,
+      "activity_diversity": 5,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "panbingkun",
+      "total_events": 1752,
+      "activity_diversity": 4,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "gengliangwang",
+      "total_events": 1320,
+      "activity_diversity": 5,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "LuciferYang",
+      "total_events": 1270,
+      "activity_diversity": 5,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "uros-db",
+      "total_events": 1109,
+      "activity_diversity": 5,
+      "active_months": 5,
+      "tier": "Core"
+    },
+    {
+      "contributor": "zhengruifeng",
+      "total_events": 1069,
+      "activity_diversity": 5,
+      "active_months": 6,
+      "tier": "Core"
+    },
+    {
+      "contributor": "MaxGekk",
+      "total_events": 997,
+      "activity_diversity": 5,
+      "active_months": 3,
+      "tier": "Active"
+    }
+  ]
+}
