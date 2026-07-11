@@ -117,10 +117,13 @@ python3 spark_6month_analysis.py
 - `legacy/`: earlier iterations of the scripts, kept for provenance
   (see `legacy/README.md`)
 
-## Planned
+## The gharc redo
 
-A rerun of this exact window using pinned gharc, with a disk and wall-clock
-comparison against the original pipeline, will be added to this repo.
+A rerun of this exact window using pinned gharc lives in [redo/](redo/),
+with the same aggregations ported to pandas and an automatic comparison
+against the numbers published above. The disk and wall-clock comparison
+against the original pipeline will be recorded there once the full run
+completes.
 
 ## License
 
