@@ -119,11 +119,15 @@ python3 spark_6month_analysis.py
 
 ## The gharc redo
 
-A rerun of this exact window using pinned gharc lives in [redo/](redo/),
+A rerun of this exact window with pinned gharc 0.1.4 lives in [redo/](redo/),
 with the same aggregations ported to pandas and an automatic comparison
-against the numbers published above. The disk and wall-clock comparison
-against the original pipeline will be recorded there once the full run
-completes.
+against the numbers published above. The rerun completed in 11 h 16 min on
+the same class of laptop, streamed roughly 350 GB of source while never
+holding more than 565 MB of temporary files on disk (the original pipeline
+peaked near 100 GB), and reproduced every finding. It also recovered 257
+more events than the original, most likely hours the original wget loop
+silently skipped. Details and the full comparison table are in
+[redo/README.md](redo/README.md).
 
 ## License
 
