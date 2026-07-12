@@ -1,0 +1,59 @@
+{
+  "gharc_version": "0.1.4",
+  "months": {
+    "2024_01": {
+      "start": "2024-01-01",
+      "end": "2024-02-01",
+      "events": 6143,
+      "parquet_bytes": 16251237,
+      "wall_clock_seconds": 6376.5,
+      "peak_temp_disk_bytes": 532347089,
+      "workers": 4
+    },
+    "2024_02": {
+      "start": "2024-02-01",
+      "end": "2024-03-01",
+      "events": 5498,
+      "parquet_bytes": 14856104,
+      "wall_clock_seconds": 6519.1,
+      "peak_temp_disk_bytes": 537854344,
+      "workers": 4
+    },
+    "2024_03": {
+      "start": "2024-03-01",
+      "end": "2024-04-01",
+      "events": 7577,
+      "parquet_bytes": 21510545,
+      "wall_clock_seconds": 6779.1,
+      "peak_temp_disk_bytes": 552785554,
+      "workers": 4
+    },
+    "2024_04": {
+      "start": "2024-04-01",
+      "end": "2024-05-01",
+      "events": 8831,
+      "parquet_bytes": 25388415,
+      "wall_clock_seconds": 7827.9,
+      "peak_temp_disk_bytes": 536605191,
+      "workers": 4
+    },
+    "2024_05": {
+      "start": "2024-05-01",
+      "end": "2024-06-01",
+      "events": 7297,
+      "parquet_bytes": 20156168,
+      "wall_clock_seconds": 6843.5,
+      "peak_temp_disk_bytes": 538029565,
+      "workers": 4
+    },
+    "2024_06": {
+      "start": "2024-06-01",
+      "end": "2024-07-01",
+      "events": 5122,
+      "parquet_bytes": 14141070,
+      "wall_clock_seconds": 6220.9,
+      "peak_temp_disk_bytes": 565385546,
+      "workers": 4
+    }
+  }
+}
